@@ -1,0 +1,6 @@
+{
+  "name": "AfroSound",
+  "description": "L'application de streaming ultime de musique d'Afrique. Écoutez vos racines avec des playlists personnalisées et un tableau de bord analytique complet pour les artistes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
