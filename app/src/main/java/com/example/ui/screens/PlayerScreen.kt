@@ -259,7 +259,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.SkipPrevious,
-                        contentDescription = "Suivant",
+                        contentDescription = "Précédent",
                         tint = WarmCream,
                         modifier = Modifier.size(36.dp)
                     )
@@ -288,7 +288,7 @@ fun PlayerScreen(
                     ) {
                         Icon(
                             imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                            contentDescription = "Jouer",
+                            contentDescription = if (isPlaying) "Mettre en pause" else "Lancer la lecture",
                             tint = LeafGreen,
                             modifier = Modifier.size(36.dp)
                         )
