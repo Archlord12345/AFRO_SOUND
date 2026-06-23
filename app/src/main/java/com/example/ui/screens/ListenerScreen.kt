@@ -50,7 +50,7 @@ fun ListenerScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(
                             imageVector = Icons.Default.MusicNote,
-                            contentDescription = null,
+                            contentDescription = "Logo AfroSound",
                             tint = LeafGreen,
                             modifier = Modifier.padding(end = 8.dp)
                         )
@@ -961,7 +961,7 @@ fun TrackListRow(
         ) {
             Icon(
                 imageVector = if (track.isFavorite) Icons.Default.Favorite else Icons.Default.FavoriteBorder,
-                contentDescription = "Favori",
+                contentDescription = if (track.isFavorite) "Retirer des favoris" else "Ajouter aux favoris",
                 tint = if (track.isFavorite) AccentRed else MutedCream
             )
         }
@@ -1030,7 +1030,7 @@ fun MiniPlayer(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Lecture",
+                        contentDescription = if (isPlaying) "Pause" else "Lecture",
                         tint = LeafGreen,
                         modifier = Modifier.size(28.dp)
                     )
