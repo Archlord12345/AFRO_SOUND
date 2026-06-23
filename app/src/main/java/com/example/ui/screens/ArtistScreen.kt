@@ -69,7 +69,7 @@ fun ArtistScreen(
                     Row(verticalAlignment = Alignment.CenterVertically) {
                         Icon(
                             imageVector = Icons.Default.Audiotrack,
-                            contentDescription = null,
+                            contentDescription = "Logo Studio Créateur",
                             tint = SunsetOrange,
                             modifier = Modifier.padding(end = 8.dp)
                         )
@@ -374,7 +374,7 @@ fun StatItem(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(title, style = MaterialTheme.typography.labelSmall.copy(color = MutedCream))
-                Icon(imageVector = icon, contentDescription = null, tint = accentColor, modifier = Modifier.size(16.dp))
+                Icon(imageVector = icon, contentDescription = title, tint = accentColor, modifier = Modifier.size(16.dp))
             }
 
             Spacer(modifier = Modifier.height(8.dp))
