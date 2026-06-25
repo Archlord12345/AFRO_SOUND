@@ -247,7 +247,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Shuffle,
-                        contentDescription = "Aléatoire",
+                        contentDescription = if (isShuffle) "Désactiver l'aléatoire" else "Activer l'aléatoire",
                         tint = if (isShuffle) LeafGreen else MutedCream
                     )
                 }
@@ -259,7 +259,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.SkipPrevious,
-                        contentDescription = "Suivant",
+                        contentDescription = "Précédent",
                         tint = WarmCream,
                         modifier = Modifier.size(36.dp)
                     )
@@ -275,7 +275,9 @@ fun PlayerScreen(
                                 listOf(LeafGreen, SunsetOrange, GoldYellow)
                             )
                         )
-                        .clickable { viewModel.togglePlayPause() }
+                        .clickable(
+                            onClickLabel = if (isPlaying) "Mettre en pause" else "Lancer la lecture"
+                        ) { viewModel.togglePlayPause() }
                         .testTag("player_play_pause_btn"),
                     contentAlignment = Alignment.Center
                 ) {
@@ -288,7 +290,7 @@ fun PlayerScreen(
                     ) {
                         Icon(
                             imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                            contentDescription = "Jouer",
+                            contentDescription = if (isPlaying) "Pause" else "Lecture",
                             tint = LeafGreen,
                             modifier = Modifier.size(36.dp)
                         )
@@ -315,7 +317,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Repeat,
-                        contentDescription = "Répéter",
+                        contentDescription = if (isRepeat) "Désactiver la répétition" else "Activer la répétition",
                         tint = if (isRepeat) SunsetOrange else MutedCream
                     )
                 }
@@ -422,7 +424,7 @@ fun LyricsCard(track: Track) {
                 }
                 Icon(
                     imageVector = if (expanded) Icons.Default.ExpandLess else Icons.Default.ExpandMore,
-                    contentDescription = null,
+                    contentDescription = if (expanded) "Réduire les paroles" else "Afficher les paroles",
                     tint = MutedCream
                 )
             }

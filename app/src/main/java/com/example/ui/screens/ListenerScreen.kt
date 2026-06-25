@@ -1030,7 +1030,7 @@ fun MiniPlayer(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Lecture",
+                        contentDescription = if (isPlaying) "Pause" else "Lecture",
                         tint = LeafGreen,
                         modifier = Modifier.size(28.dp)
                     )
