@@ -1,0 +1,3 @@
+## 2026-06-26 - Dynamic Media Control Accessibility Labels
+**Learning:** Dynamic accessibility labels for media controls (Play/Pause, Shuffle, Repeat) should reflect the state change that will occur (e.g., "Pause" if currently playing) rather than a static label. This is crucial for screen reader users to understand the current state and the effect of their action. Additionally, maintaining language consistency (e.g., all labels in French) ensures a cohesive user experience.
+**Action:** Always use conditional logic for `contentDescription` on toggle buttons and verify that all labels match the application's primary language.
