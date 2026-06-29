@@ -247,7 +247,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Shuffle,
-                        contentDescription = "Aléatoire",
+                        contentDescription = if (isShuffle) "Désactiver l'aléatoire" else "Activer l'aléatoire",
                         tint = if (isShuffle) LeafGreen else MutedCream
                     )
                 }
@@ -259,7 +259,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.SkipPrevious,
-                        contentDescription = "Suivant",
+                        contentDescription = "Précédent",
                         tint = WarmCream,
                         modifier = Modifier.size(36.dp)
                     )
@@ -288,7 +288,7 @@ fun PlayerScreen(
                     ) {
                         Icon(
                             imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                            contentDescription = "Jouer",
+                            contentDescription = if (isPlaying) "Pause" else "Jouer",
                             tint = LeafGreen,
                             modifier = Modifier.size(36.dp)
                         )
@@ -315,7 +315,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Repeat,
-                        contentDescription = "Répéter",
+                        contentDescription = if (isRepeat) "Désactiver la répétition" else "Activer la répétition",
                         tint = if (isRepeat) SunsetOrange else MutedCream
                     )
                 }
