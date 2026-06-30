@@ -122,7 +122,7 @@ fun ListenerScreen(
                             icon = {
                                 Icon(
                                     imageVector = icons[i],
-                                    contentDescription = tab,
+                                    contentDescription = null,
                                     tint = if (isSelected) LeafGreen else MutedCream
                                 )
                             },
@@ -652,7 +652,7 @@ fun PlaylistDetailView(
             IconButton(onClick = { viewModel.selectPlaylist(null) }) {
                 Icon(
                     imageVector = Icons.Default.ArrowBack,
-                    contentDescription = "Back",
+                    contentDescription = "Retour",
                     tint = WarmCream
                 )
             }
@@ -664,7 +664,7 @@ fun PlaylistDetailView(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Delete,
-                        contentDescription = "Delete Playlist",
+                        contentDescription = "Supprimer la playlist",
                         tint = AccentRed
                     )
                 }
@@ -1030,7 +1030,7 @@ fun MiniPlayer(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Lecture",
+                        contentDescription = if (isPlaying) "Pause" else "Lancer la lecture",
                         tint = LeafGreen,
                         modifier = Modifier.size(28.dp)
                     )
