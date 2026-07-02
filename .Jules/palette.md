@@ -1,0 +1,3 @@
+## 2025-05-14 - Standardizing Media Accessibility in French
+**Learning:** The application uses French as its primary UI language, but accessibility labels were inconsistent. Some used English ("Back"), others were incorrect ("Suivant" for Skip Previous), and others were static for dynamic states. Screen reader users benefit significantly from dynamic labels that describe the *next* state (e.g., "Mettre en pause" when playing) and from removing redundant labels on icons paired with text.
+**Action:** Use conditional logic for `contentDescription` on media controls and set it to `null` for icons that have adjacent descriptive text. Ensure all labels match the application's locale.
