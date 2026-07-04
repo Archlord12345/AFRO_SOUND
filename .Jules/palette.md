@@ -1,0 +1,3 @@
+## 2025-05-15 - Standardized French Accessibility Labels
+**Learning:** In a media player application using Jetpack Compose, ensuring that accessibility labels (`contentDescription`) are dynamic and accurately reflect the state of toggles (like Shuffle, Repeat, and Play/Pause) significantly improves the experience for screen reader users. Localization consistency is also critical; a 'Previous' button labeled 'Next' ('Suivant') is a major accessibility blocker.
+**Action:** Always verify that icon-only buttons have descriptive, state-aware `contentDescription` values. Use standardized terms when localizing (e.g., 'Précédent' for Previous, 'Suivant' for Next, 'Mettre en pause' for Pause, 'Lancer la lecture' for Play).
