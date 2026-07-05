@@ -1,0 +1,3 @@
+## 2025-05-15 - Dynamic Accessibility Labels for Media Controls
+**Learning:** Dynamic accessibility labels for media controls (Play/Pause, Shuffle, Repeat) should use conditional logic to reflect the state change that will occur (e.g., if (isPlaying) 'Mettre en pause' else 'Lancer la lecture') rather than a static label. This informs the user of the *result* of the action they are about to take.
+**Action:** Always implement conditional logic for state-based accessibility labels and ensure that localized terms correctly describe the action (e.g., 'Précédent' for Skip Previous instead of 'Suivant').
