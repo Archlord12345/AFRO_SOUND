@@ -1020,7 +1020,7 @@ fun MiniPlayer(
 
                 // Previous Button
                 IconButton(onClick = { viewModel.previousTrack() }) {
-                    Icon(imageVector = Icons.Default.SkipPrevious, contentDescription = "Reculer", tint = WarmCream)
+                    Icon(imageVector = Icons.Default.SkipPrevious, contentDescription = "Précédent", tint = WarmCream)
                 }
 
                 // Play / Pause Button with responsive design ripple
@@ -1030,7 +1030,7 @@ fun MiniPlayer(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Lecture",
+                        contentDescription = if (isPlaying) "Pause" else "Jouer",
                         tint = LeafGreen,
                         modifier = Modifier.size(28.dp)
                     )
