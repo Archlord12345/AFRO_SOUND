@@ -1,0 +1,3 @@
+## 2026-03-31 - Dynamic Media Controls & Redundancy in Jetpack Compose
+**Learning:** For a fully accessible media player UI, state-dependent controls (Play/Pause, Shuffle, Repeat) must have dynamic content descriptions representing the action that *will* occur rather than static states. Furthermore, UI icons paired with text labels must have contentDescription set to null to prevent screen readers from repeating the same announcement twice.
+**Action:** Always verify if an icon is adjacent to descriptive text and use conditional state-based expressions for all media control content descriptions.
