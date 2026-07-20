@@ -1,0 +1,3 @@
+## 2026-05-22 - French Localization Anglicisms & Media Control Copy-Paste Bugs
+**Learning:** In localized applications (especially French), literal translations such as "EXPANDRE" for "expand" are frequently used by mistake, when natural terms like "DÉVELOPPER" are expected. Additionally, copy-pasting playback control components often propagates incorrect or static labels (like "Suivant" on a "Skip Previous" button), which misleads screen readers.
+**Action:** Always verify that French UI buttons use natural localized terms ("DÉVELOPPER"/"AFFICHER" instead of "EXPANDRE") and that control panel buttons (such as Skip Previous and Play/Pause) have unique, dynamic, and state-accurate accessibility descriptions ("Précédent", "Mettre en pause", "Lancer la lecture").
