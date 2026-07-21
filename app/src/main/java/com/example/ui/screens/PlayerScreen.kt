@@ -247,7 +247,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Shuffle,
-                        contentDescription = "Aléatoire",
+                        contentDescription = if (isShuffle) "Désactiver l'aléatoire" else "Activer l'aléatoire",
                         tint = if (isShuffle) LeafGreen else MutedCream
                     )
                 }
@@ -259,7 +259,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.SkipPrevious,
-                        contentDescription = "Suivant",
+                        contentDescription = "Précédent",
                         tint = WarmCream,
                         modifier = Modifier.size(36.dp)
                     )
@@ -288,7 +288,7 @@ fun PlayerScreen(
                     ) {
                         Icon(
                             imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                            contentDescription = "Jouer",
+                            contentDescription = if (isPlaying) "Mettre en pause" else "Lancer la lecture",
                             tint = LeafGreen,
                             modifier = Modifier.size(36.dp)
                         )
@@ -315,7 +315,7 @@ fun PlayerScreen(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Repeat,
-                        contentDescription = "Répéter",
+                        contentDescription = if (isRepeat) "Désactiver la répétition" else "Activer la répétition",
                         tint = if (isRepeat) SunsetOrange else MutedCream
                     )
                 }
@@ -398,7 +398,9 @@ fun LyricsCard(track: Track) {
     Card(
         modifier = Modifier
             .fillMaxWidth()
-            .clickable { expanded = !expanded },
+            .clickable(
+                onClickLabel = if (expanded) "Réduire les paroles" else "Développer les paroles"
+            ) { expanded = !expanded },
         colors = CardDefaults.cardColors(containerColor = SurfaceDark),
         border = BorderStroke(1.dp, ForestGreen)
     ) {
@@ -443,7 +445,7 @@ fun LyricsCard(track: Track) {
             if (!expanded) {
                 Spacer(modifier = Modifier.height(6.dp))
                 Text(
-                    text = "TAPEZ POUR EXPANDRE",
+                    text = "TAPEZ POUR DÉVELOPPER",
                     style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                     color = LeafGreen
                 )
