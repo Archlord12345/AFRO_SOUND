@@ -1,0 +1,3 @@
+## 2026-05-22 - Stateful and Dynamic Media Controls Localization
+**Learning:** Screen readers require contextually accurate labels for toggleable and stateful actions. Descriptive labels should reflect the action that will happen next (e.g., "Désactiver l'aléatoire" vs "Activer l'aléatoire") rather than a generic static description ("Aléatoire"). Also, copying a next/previous button often introduces duplicate/incorrect descriptions that must be resolved (e.g., using "Précédent" instead of "Suivant").
+**Action:** Always verify that interactive buttons use state-dependent conditional values for their contentDescription or accessibility label.
