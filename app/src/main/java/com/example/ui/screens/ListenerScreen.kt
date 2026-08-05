@@ -652,7 +652,7 @@ fun PlaylistDetailView(
             IconButton(onClick = { viewModel.selectPlaylist(null) }) {
                 Icon(
                     imageVector = Icons.Default.ArrowBack,
-                    contentDescription = "Back",
+                    contentDescription = "Retour",
                     tint = WarmCream
                 )
             }
@@ -664,7 +664,7 @@ fun PlaylistDetailView(
                 ) {
                     Icon(
                         imageVector = Icons.Default.Delete,
-                        contentDescription = "Delete Playlist",
+                        contentDescription = "Supprimer la playlist",
                         tint = AccentRed
                     )
                 }
@@ -1020,7 +1020,7 @@ fun MiniPlayer(
 
                 // Previous Button
                 IconButton(onClick = { viewModel.previousTrack() }) {
-                    Icon(imageVector = Icons.Default.SkipPrevious, contentDescription = "Reculer", tint = WarmCream)
+                    Icon(imageVector = Icons.Default.SkipPrevious, contentDescription = "Précédent", tint = WarmCream)
                 }
 
                 // Play / Pause Button with responsive design ripple
@@ -1030,7 +1030,7 @@ fun MiniPlayer(
                 ) {
                     Icon(
                         imageVector = if (isPlaying) Icons.Default.Pause else Icons.Default.PlayArrow,
-                        contentDescription = "Lecture",
+                        contentDescription = if (isPlaying) "Mettre en pause" else "Lancer la lecture",
                         tint = LeafGreen,
                         modifier = Modifier.size(28.dp)
                     )
