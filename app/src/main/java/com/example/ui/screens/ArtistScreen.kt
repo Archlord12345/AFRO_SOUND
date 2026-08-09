@@ -159,7 +159,7 @@ fun ArtistScreen(
                             shape = RoundedCornerShape(16.dp),
                             modifier = Modifier.testTag("upload_track_button")
                         ) {
-                            Icon(imageVector = Icons.Default.Publish, contentDescription = "Publish", modifier = Modifier.size(16.dp))
+                            Icon(imageVector = Icons.Default.Publish, contentDescription = null, modifier = Modifier.size(16.dp))
                             Spacer(modifier = Modifier.width(4.dp))
                             Text("Publier", style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold))
                         }
